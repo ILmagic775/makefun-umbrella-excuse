@@ -1,3 +1,5 @@
+"""Write the umbrella's one-line excuse to /output/entry.txt."""
+
 import os
 
 ENTRY = "I didn't vanish today — you lent me to your coworker in March and I've been living in her trunk ever since; I just let the rain deliver the news."
