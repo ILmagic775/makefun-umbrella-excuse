@@ -1,4 +1,4 @@
-# I Vanished in March, the Rain Just Delivered the News
+# A Coat Rack With Abandonment Issues
 
 [![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/ILmagic775/makefun-umbrella-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/leaderboard)
@@ -6,6 +6,6 @@
 
 Bounty: https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68
 
-> I didn't vanish today — you lent me to your coworker in March and I've been living in her trunk ever since; I just let the rain deliver the news.
+> You only remember me when it rains; the other 300 days I'm a coat rack with abandonment issues.
 
 Run: `python3 main.py`

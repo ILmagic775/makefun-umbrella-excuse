@@ -2,10 +2,14 @@
 
 import os
 
-ENTRY = "I didn't vanish today — you lent me to your coworker in March and I've been living in her trunk ever since; I just let the rain deliver the news."
+ENTRY = (
+    "You only remember me when it rains; the other 300 days "
+    "I'm a coat rack with abandonment issues."
+)
 
 
 def main():
+    assert "\n" not in ENTRY, "one line only"
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as f:
